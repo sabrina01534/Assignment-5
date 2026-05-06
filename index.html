@@ -22,7 +22,7 @@
            </div>
            </div>
           <div class="">
-         <button class="bg-green-100 btn rounded-xl w-20"><span class="font-bold">0</span><p><i class="fa-solid fa-heart w-20 text-red-500"></i></p></button>
+         <button class="bg-green-100 btn rounded-xl w-20"><span id="total-quantity" class="font-bold">0</span><p><i class="fa-solid fa-heart w-20 text-red-500"></i></p></button>
           <button class="bg-green-100 btn rounded-xl w-20"><span>100</span><i class="fa-solid fa-star text-yellow-400"></i></button>
           <button class="bg-green-500 btn rounded-xl w-25"> 2 Copy</button>
         </div>   
@@ -47,229 +47,230 @@
 </section>
  <!-- card -->
 
-   <section class="11/12 mx-auto grid grid-cols-12 gap-7">
-    <section class="col-span-9">
+   <section id="card-container" class="11/12 mx-auto grid grid-cols-12 gap-7">
+    <section id="card-box" class="col-span-9">
         <div class="p-2">
             <div class="grid grid-cols-3 gap-3 mt-4 ">
 <!-- card-1 -->
-                 <div className="card bg-white shadow-sm p-3 border-3">
+ 
+<div class="card bg-white shadow-sm w-70 p-3">
  <div class="flex justify-between">
-     <figure class="h-10 w-10 m-5">
+     <figure class="h-10 w-10">
     <img
       src="./assets/emergency.png"
       alt="Shoes"
       class="rounded-xl" />
   </figure>
-  <p><i class="fa-regular fa-heart mt-8"></i></p>
+  <p><i class="fa-regular fa-heart "></i></p>
  </div>
-  <div className="card-body w-15 h-15 m-5">
-    <h2 className="card-title">National Emergency Number </h2>
-    <p>National Emergency</p><br>
-    <p class="text-2xl font-bold">999</p>
+  <div class="card-body">
+    <h2 class="card-title">National Emergency Number </h2>
+    <p>National Emergency</p>
+        <p class="text-2xl font-bold">999</p>
     <button class="rounded-xl w-15 bg-gray-100 mb-3">All</button>
-    <div className="card-actions justify-between">
-      <button class="btn rounded-xl w-30"><p><i class="fa-solid fa-file"></i></p>Copy</button>
-      <button class="btn rounded-xl w-30 bg-green-500"><p><i class="fa-solid fa-phone"></i></p>Call</button>
+    <div class="card-actions flex justify-between">
+      <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
+      <button id="card-btn" class="btn rounded-xl w-20 bg-green-500 cart-btn">📞Call</button>
     </div>
   </div>
 </div>
 <!-- card-2 -->
-                <div className="card bg-white shadow-sm p-3">
+ <div class="card bg-white shadow-sm w-70 p-3">
  <div class="flex justify-between">
-     <figure class="h-10 w-10 m-5">
+     <figure class="h-10 w-10">
     <img
-      src="./assets/police.png"
+      src="./assets/emergency.png"
       alt="Shoes"
       class="rounded-xl" />
   </figure>
-  <p><i class="fa-regular fa-heart mt-8"></i></p>
+  <p><i class="fa-regular fa-heart "></i></p>
  </div>
-  <div className="card-body w-20 h-20">
-    <h2 className="card-title">National Emergency Number </h2>
-    <p>National Emergency</p><br>
-    <p class="text-2xl font-bold">999</p>
-    <button class="rounded-xl w-15 bg-gray-100 mb-3">All</button>
-    <div className="card-actions justify-between">
-      <button class="btn rounded-xl w-30"><p><i class="fa-solid fa-file"></i></p>Copy</button>
-      <button class="btn rounded-xl w-30 bg-green-500"><p><i class="fa-solid fa-phone"></i></p>Call</button>
+  <div class="card-body">
+    <h2 class="card-title">Police Helpline Number </h2>
+    <p>Police</p>
+        <p class="text-2xl font-bold">999</p>
+    <button class="rounded-xl w-15 bg-gray-100 mb-3">Police</button>
+    <div class="card-actions flex justify-between">
+      <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
+      <button class="btn rounded-xl w-20 bg-green-500 cart-btn">📞Call</button>
     </div>
   </div>
 </div>
-
 <!-- card-3 -->
-                <div className="card bg-white shadow-sm p-3">
+
+<div class="card bg-white shadow-sm w-70 p-3">
  <div class="flex justify-between">
-     <figure class="h-10 w-10 m-5">
+     <figure class="h-10 w-10">
     <img
-      src="./assets/fire-service.png"
+      src="./assets/emergency.png"
       alt="Shoes"
       class="rounded-xl" />
   </figure>
-  <p><i class="fa-regular fa-heart mt-8"></i></p>
+  <p><i class="fa-regular fa-heart "></i></p>
  </div>
-  <div className="card-body w-20 h-20">
-    <h2 className="card-title">National Emergency Number </h2>
-    <p>National Emergency</p><br>
-    <p class="text-2xl font-bold">999</p>
-    <button class="rounded-xl w-15 bg-gray-100 mb-3">All</button>
-    <div className="card-actions justify-between">
-      <button class="btn rounded-xl w-30"><p><i class="fa-solid fa-file"></i></p>Copy</button>
-      <button class="btn rounded-xl w-30 bg-green-500"><p><i class="fa-solid fa-phone"></i></p>Call</button>
+  <div class="card-body">
+    <h2 class="card-title">Fire Service Number</h2>
+    <p>Fire Service</p>
+        <p class="text-2xl font-bold">999</p>
+    <button class="rounded-xl w-15 bg-gray-100 mb-3">Fire</button>
+    <div class="card-actions flex justify-between">
+      <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
+      <button class="btn rounded-xl w-20 bg-green-500 cart-btn">📞Call</button>
     </div>
   </div>
 </div>
 
-<!-- card4 -->
-                <div className="card bg-white shadow-sm p-3">
+<!-- card-4 -->
+
+<div class="card bg-white shadow-sm w-70 p-3">
  <div class="flex justify-between">
-     <figure class="h-10 w-10 m-5">
+     <figure class="h-10 w-10">
     <img
-      src="./assets/ambulance.png"
+      src="./assets/emergency.png"
       alt="Shoes"
       class="rounded-xl" />
   </figure>
-  <p><i class="fa-regular fa-heart mt-8"></i></p>
+  <p><i class="fa-regular fa-heart "></i></p>
  </div>
-  <div className="card-body w-20 h-20">
-    <h2 className="card-title">National Emergency Number </h2>
-    <p>National Emergency</p><br>
-    <p class="text-2xl font-bold">999</p>
-    <button class="rounded-xl w-15 bg-gray-100 mb-3">All</button>
-    <div className="card-actions justify-between">
-      <button class="btn rounded-xl w-30"><p><i class="fa-solid fa-file"></i></p>Copy</button>
-      <button class="btn rounded-xl w-30 bg-green-500"><p><i class="fa-solid fa-phone"></i></p>Call</button>
+  <div class="card-body">
+    <h2 class="card-title">Ambulance Service</h2>
+    <p>Ambulance</p>
+        <p class="text-2xl font-bold">1994-999999</p>
+    <button class="rounded-xl w-15 bg-gray-100 mb-3">Health</button>
+    <div class="card-actions flex justify-between">
+      <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
+      <button class="btn rounded-xl w-20 bg-green-500 cart-btn">📞Call</button>
     </div>
   </div>
 </div>
 
 <!-- card-5 -->
-                <div className="card bg-white shadow-sm p-3">
+
+<div class="card bg-white shadow-sm w-70 p-3">
  <div class="flex justify-between">
-     <figure class="h-10 w-10 m-5">
+     <figure class="h-10 w-10">
     <img
       src="./assets/emergency.png"
       alt="Shoes"
       class="rounded-xl" />
   </figure>
-  <p><i class="fa-regular fa-heart mt-8"></i></p>
+  <p><i class="fa-regular fa-heart "></i></p>
  </div>
-  <div className="card-body w-20 h-20">
-    <h2 className="card-title">National Emergency Number </h2>
-    <p>National Emergency</p><br>
-    <p class="text-2xl font-bold">999</p>
-    <button class="rounded-xl w-15 bg-gray-100 mb-3">All</button>
-    <div className="card-actions justify-between">
-      <button class="btn rounded-xl w-30"><p><i class="fa-solid fa-file"></i></p>Copy</button>
-      <button class="btn rounded-xl w-30 bg-green-500"><p><i class="fa-solid fa-phone"></i></p>Call</button>
+  <div class="card-body">
+    <h2 class="card-title">Women & Child Helpline </h2>
+    <p>Women & Child Helpline</p>
+        <p class="text-2xl font-bold">109</p>
+    <button class="rounded-xl w-15 bg-gray-100 mb-3">Help</button>
+    <div class="card-actions flex justify-between">
+      <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
+      <button class="btn rounded-xl w-20 bg-green-500 cart-btn">📞Call</button>
     </div>
   </div>
 </div>
 
 <!-- card-6 -->
 
-               <div className="card bg-white shadow-sm p-3">
+<div class="card bg-white shadow-sm w-70 p-3">
  <div class="flex justify-between">
-     <figure class="h-10 w-10 m-5">
+     <figure class="h-10 w-10">
     <img
       src="./assets/emergency.png"
       alt="Shoes"
       class="rounded-xl" />
   </figure>
-  <p><i class="fa-regular fa-heart mt-8"></i></p>
+  <p><i class="fa-regular fa-heart "></i></p>
  </div>
-  <div className="card-body w-20 h-20">
-    <h2 className="card-title">National Emergency Number </h2>
-    <p>National Emergency</p><br>
-    <p class="text-2xl font-bold">999</p>
-    <button class="rounded-xl w-15 bg-gray-100 mb-3">All</button>
-    <div className="card-actions justify-between">
-      <button class="btn rounded-xl w-30"><p><i class="fa-solid fa-file"></i></p>Copy</button>
-      <button class="btn rounded-xl w-30 bg-green-500"><p><i class="fa-solid fa-phone"></i></p>Call</button>
+  <div class="card-body">
+    <h2 class="card-title">Anti-Corruption Helpline </h2>
+    <p>Anti-Corruption</p>
+        <p class="text-2xl font-bold">106</p>
+    <button class="rounded-xl w-15 bg-gray-100 mb-3">Govt.</button>
+    <div class="card-actions flex justify-between">
+      <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
+      <button class="btn rounded-xl w-20 bg-green-500 cart-btn">📞Call</button>
     </div>
   </div>
 </div>
 
 <!-- card-7 -->
 
-               <div className="card bg-white shadow-sm p-3">
+<div class="card bg-white shadow-sm w-70 p-3">
  <div class="flex justify-between">
-     <figure class="h-10 w-10 m-5">
+     <figure class="h-10 w-10">
     <img
       src="./assets/emergency.png"
       alt="Shoes"
       class="rounded-xl" />
   </figure>
-  <p><i class="fa-regular fa-heart mt-8"></i></p>
+  <p><i class="fa-regular fa-heart "></i></p>
  </div>
-  <div className="card-body w-20 h-20">
-    <h2 className="card-title">National Emergency Number </h2>
-    <p>National Emergency</p><br>
-    <p class="text-2xl font-bold">999</p>
-    <button class="rounded-xl w-15 bg-gray-100 mb-3">All</button>
-    <div className="card-actions justify-between">
-      <button class="btn rounded-xl w-30"><p><i class="fa-solid fa-file"></i></p>Copy</button>
-      <button class="btn rounded-xl w-30 bg-green-500"><p><i class="fa-solid fa-phone"></i></p>Call</button>
+  <div class="card-body">
+    <h2 class="card-title">Electricity Helpline</h2>
+    <p>Electricity Outage</p>
+        <p class="text-2xl font-bold">16216</p>
+    <button class="rounded-xl w-15 bg-gray-100 mb-3">Electricity</button>
+    <div class="card-actions flex justify-between">
+      <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
+      <button class="btn rounded-xl w-20 bg-green-500 cart-btn">📞Call</button>
     </div>
   </div>
 </div>
 
 <!-- card-8 -->
 
-               <div className="card bg-white shadow-sm p-3">
+<div class="card bg-white shadow-sm w-70 p-3">
  <div class="flex justify-between">
-     <figure class="h-10 w-10 m-5">
-    <img
-      src="./assets/emergency.png"
-      alt="Shoes"
-      class="rounded-xl"/>
-  </figure>
-  <p><i class="fa-regular fa-heart mt-8"></i></p>
- </div>
-  <div className="card-body w-20 h-20">
-    <h2 className="card-title">National Emergency Number </h2>
-    <p>National Emergency</p><br>
-    <p class="text-2xl font-bold">999</p>
-    <button class="rounded-xl w-15 bg-gray-100 mb-3">All</button>
-    <div className="card-actions justify-between">
-      <button class="btn rounded-xl w-30"><p><i class="fa-solid fa-file"></i></p>Copy</button>
-      <button class="btn rounded-xl w-30 bg-green-500"><p><i class="fa-solid fa-phone"></i></p>Call</button>
-    </div>
-  </div>
-</div>
-
-<!-- card-9 -->
-
-               <div className="card bg-white shadow-sm p-3">
- <div class="flex justify-between">
-     <figure class="h-10 w-10 m-5">
+     <figure class="h-10 w-10">
     <img
       src="./assets/emergency.png"
       alt="Shoes"
       class="rounded-xl" />
   </figure>
-  <p><i class="fa-regular fa-heart mt-8"></i></p>
+  <p><i class="fa-regular fa-heart "></i></p>
  </div>
-  <div className="card-body w-20 h-20">
-    <h2 className="card-title">National Emergency Number </h2>
-    <p>National Emergency</p><br>
-    <p class="text-2xl font-bold">999</p>
-    <button class="rounded-xl w-15 bg-gray-100 mb-3">All</button>
-    <div className="card-actions justify-between">
-      <button class="btn rounded-xl w-30"><p><i class="fa-solid fa-file"></i></p>Copy</button>
-      <button class="btn rounded-xl w-30 bg-green-500"><p><i class="fa-solid fa-phone"></i></p>Call</button>
+  <div class="card-body">
+    <h2 class="card-title">Brac Helpline</h2>
+    <p>Brac</p>
+        <p class="text-2xl font-bold">16445</p>
+    <button class="rounded-xl w-15 bg-gray-100 mb-3">NGO</button>
+    <div class="card-actions flex justify-between">
+      <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
+      <button class="btn rounded-xl w-20 bg-green-500 cart-btn">📞Call</button>
     </div>
   </div>
 </div>
 
+<!-- card-9 -->
+ <div class="card bg-white shadow-sm w-70 p-2">
+ <div class="flex justify-between">
+     <figure class="h-10 w-10">
+    <img
+      src="./assets/emergency.png"
+      alt="Shoes"
+      class="rounded-xl" />
+  </figure>
+  <p><i class="fa-regular fa-heart "></i></p>
+ </div>
+  <div class="card-body">
+    <h2 class="card-title">Bangladesh Railway Helpline  </h2>
+    <p>Bangladesh Railway</p>
+        <p class="text-2xl font-bold">163</p>
+    <button class="rounded-xl w-15 bg-gray-100 mb-3">Travel</button>
+    <div class="card-actions flex justify-between">
+      <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
+      <button class="btn rounded-xl w-20 bg-green-500 cart-btn">📞Call</button>
+    </div>
+  </div>
+</div>
 
             </div>
         </div>
     </section>
 
-    <aside class="col-span-3 p-3">
+    <aside class="col-span-3 p-5">
         <div class="bg-white flex justify-between p-2 rounded-xl">
            <h1 class="m-3 font-bold"><i class="fa-regular fa-alarm-clock"></i>Call History</h1> 
-       <button class="btn bg-green-500 rounded-xl w-22 mt-1">Clear</button>
+       <button id="btn-clear" class="btn bg-green-500 rounded-xl w-22 mt-1">Clear</button>
         </div>
 
     </aside>
