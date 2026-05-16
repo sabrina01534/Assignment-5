@@ -21,11 +21,22 @@ heartButton.parentElement.addEventListener("click",function(){
     const currentQuantity=Number(quantity)+1;
     getElement("total-quantity").innerText=currentQuantity
 })
+
+  const Coin=cartButton.querySelector("coin-btn")
+  console.log(Coin)
+
+  Coin.addEventListener("click",function(){
+      const count=getElement("coin").innerText
+    console.log(count)
+   
+    const currentcount=Number(count)-20;
+    getElement("coin").innerText=currentcount;
+  })
+
   callButton.addEventListener("click", function () {
     const cardTitle =cartButton.querySelector(".card-title").innerText;
     console.log(cardTitle);
     
-   
     const callNumber=cartButton.querySelector(".call-number")
     console.log(callNumber);
 
