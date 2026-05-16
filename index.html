@@ -48,7 +48,7 @@
  <!-- card -->
 
    <section id="card-container" class="11/12 mx-auto grid grid-cols-12 gap-7">
-    <section id="card-box" class="col-span-9">
+    <section id="" class="col-span-9">
         <div class="p-2">
             <div class="grid grid-cols-3 gap-3 mt-4 ">
 <!-- card-1 -->
@@ -66,7 +66,7 @@
   <div class="card-body">
     <h2 class="card-title">National Emergency Number </h2>
     <p>National Emergency</p>
-        <p class="text-2xl font-bold">999</p>
+        <p class="call-number text-2xl font-bold">999</p>
     <button class="rounded-xl w-15 bg-gray-100 mb-3">All</button>
     <div class="card-actions flex justify-between">
       <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
@@ -75,26 +75,26 @@
   </div>
 </div>
 <!-- card-2 -->
- <div class="card bg-white shadow-sm w-70 p-3">
+<div class="card bg-white shadow-sm w-70 p-3">
  <div class="flex justify-between">
      <figure class="h-10 w-10">
     <img
-      src="./assets/emergency.png"
+      src="./assets/police.png"
       alt="Shoes"
       class="rounded-xl" />
   </figure>
   <p><i class="fa-regular fa-heart "></i></p>
  </div>
   <div class="card-body">
-<div>
+
       <h2 class="card-title">Police Helpline Number </h2>
     <p>Police</p>
-        <p class="text-2xl font-bold">999</p>
+        <p class="call-number text-2xl font-bold">999</p>
     <button class="rounded-xl w-15 bg-gray-100 mb-3">Police</button>
-</div>
+
     <div class="card-actions flex justify-between">
       <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
-      <button class="btn rounded-xl w-20 bg-green-500 cart-btn">📞Call</button>
+      <button id="card-btn" class="btn rounded-xl w-20 bg-green-500 cart-btn">📞Call</button>
     </div>
   </div>
 </div>
@@ -104,7 +104,7 @@
  <div class="flex justify-between">
      <figure class="h-10 w-10">
     <img
-      src="./assets/emergency.png"
+      src="./assets/fire-service.png"
       alt="Shoes"
       class="rounded-xl" />
   </figure>
@@ -113,7 +113,7 @@
   <div class="card-body">
     <h2 class="card-title">Fire Service Number</h2>
     <p>Fire Service</p>
-        <p class="text-2xl font-bold call-number">999</p>
+        <p class="call-number text-2xl font-bold call-number">999</p>
     <button class="rounded-xl w-15 bg-gray-100 mb-3">Fire</button>
     <div class="card-actions flex justify-between">
       <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
@@ -128,7 +128,7 @@
  <div class="flex justify-between">
      <figure class="h-10 w-10">
     <img
-      src="./assets/emergency.png"
+      src="./assets/ambulance.png"
       alt="Shoes"
       class="rounded-xl" />
   </figure>
@@ -137,7 +137,7 @@
   <div class="card-body">
     <h2 class="card-title">Ambulance Service</h2>
     <p>Ambulance</p>
-        <p class="text-2xl font-bold">1994-999999</p>
+        <p class="call-number text-2xl font-bold">1994-999999</p>
     <button class="rounded-xl w-15 bg-gray-100 mb-3">Health</button>
     <div class="card-actions flex justify-between">
       <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
@@ -161,7 +161,7 @@
   <div class="card-body">
     <h2 class="card-title">Women & Child Helpline </h2>
     <p>Women & Child Helpline</p>
-        <p class="text-2xl font-bold">109</p>
+        <p class="call-number text-2xl font-bold">109</p>
     <button class="rounded-xl w-15 bg-gray-100 mb-3">Help</button>
     <div class="card-actions flex justify-between">
       <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
@@ -185,7 +185,7 @@
   <div class="card-body">
     <h2 class="card-title">Anti-Corruption Helpline </h2>
     <p>Anti-Corruption</p>
-        <p class="text-2xl font-bold">106</p>
+        <p class="call-number text-2xl font-bold">106</p>
     <button class="rounded-xl w-15 bg-gray-100 mb-3">Govt.</button>
     <div class="card-actions flex justify-between">
       <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
@@ -209,7 +209,7 @@
   <div class="card-body">
     <h2 class="card-title">Electricity Helpline</h2>
     <p>Electricity Outage</p>
-        <p class="text-2xl font-bold">16216</p>
+        <p class="call-number text-2xl font-bold">16216</p>
     <button class="rounded-xl w-15 bg-gray-100 mb-3">Electricity</button>
     <div class="card-actions flex justify-between">
       <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
@@ -233,7 +233,7 @@
   <div class="card-body">
     <h2 class="card-title">Brac Helpline</h2>
     <p>Brac</p>
-        <p class="text-2xl font-bold">16445</p>
+        <p class="call-number text-2xl font-bold">16445</p>
     <button class="rounded-xl w-15 bg-gray-100 mb-3">NGO</button>
     <div class="card-actions flex justify-between">
       <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
@@ -256,7 +256,7 @@
   <div class="card-body">
     <h2 class="card-title">Bangladesh Railway Helpline  </h2>
     <p>Bangladesh Railway</p>
-        <p class="text-2xl font-bold">163</p>
+        <p class="call-number text-2xl font-bold">163</p>
     <button class="rounded-xl w-15 bg-gray-100 mb-3">Travel</button>
     <div class="card-actions flex justify-between">
       <button class="btn rounded-xl w-20"><p><i class="fa-solid fa-file"></i></p>Copy</button>
@@ -270,10 +270,21 @@
     </section>
 
     <aside class="col-span-3 p-5">
-        <div class="bg-white flex justify-between p-2 rounded-xl">
-           <h1 class="m-3 font-bold"><i class="fa-regular fa-alarm-clock"></i>Call History</h1> 
+        <div class="bg-white rounded-xl">
+         <div class="flex justify-between p-2">
+            <h1 class="m-3 font-bold"><i class="fa-regular fa-alarm-clock"></i>Call History</h1> 
        <button id="btn-clear" class="btn bg-green-500 rounded-xl w-22 mt-1">Clear</button>
-        </div>
+       
+         </div>
+
+<div>
+
+</div>
+
+  <div class="space-y-5" id="cart-container">
+</div>
+ </div>
+
 
     </aside>
 
